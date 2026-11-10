@@ -1,4 +1,3 @@
-
 <!-- WELCOME TO THE MATRIX -->
 <div align="center">
 
@@ -14,6 +13,8 @@ I build developer tools, backend systems, and research software.
 
 ### Tools & research
 
+- <img src="https://raw.githubusercontent.com/puneet-chandna/Crop-Stress-Detection-Model/main/assets/logo.svg" width="22" height="22" alt="Crop Stress Detection logo"> **[Crop Stress Detection](https://github.com/puneet-chandna/Crop-Stress-Detection-Model)** — Classify salinity stress in paddy and okra with an attention LSTM and XGBoost hybrid, tested on unseen plants.
+- <img src="https://raw.githubusercontent.com/puneet-chandna/agent-skills/main/docs/assets/icon-512.png" width="22" height="22" alt="Agent Skills logo"> **[Agent Skills](https://github.com/puneet-chandna/agent-skills)** — Workflows for coding agents to profile and speed up backend services, with measured results and explicit change budgets.
 - <img src="https://raw.githubusercontent.com/puneet-chandna/requests-native/main/docs/assets/logo.png" width="22" height="22" alt="Requests Native logo"> **[requests-native](https://github.com/puneet-chandna/requests-native)** — Rust HTTP clients with async, blocking, and Python requests-compatible APIs.
 - 🦛 **[Lattora](https://github.com/puneet-chandna/Lattora)** — Run reproducible VM placement experiments from your terminal.
 - 📈 **[0DTE Dealer Gamma](https://github.com/puneet-chandna/0DTE-dealer-gamma)** — Explore SPX gamma exposure, zero-gamma levels, and historical session replays.
